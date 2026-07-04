@@ -8,24 +8,42 @@ import AppKit
 final class SpriteAnimator {
 
     private let imageView: NSImageView
+    private var kind: PetKind
     private var framesByState: [PetState: [NSImage]] = [:]
     private var currentState: PetState = .idle
     private var frameIndex = 0
     private var timer: Timer?
     private let frameInterval: TimeInterval = 1.0 / 8.0
 
-    init(imageView: NSImageView) {
+    init(imageView: NSImageView, kind: PetKind) {
         self.imageView = imageView
-        framesByState[.idle] = Self.loadFrames(for: .idle)
-        framesByState[.irritated] = Self.loadFrames(for: .irritated)
+        self.kind = kind
+        loadFramesForCurrentKind()
         showCurrentFrame()
         startTimerIfNeeded()
     }
 
-    private static func loadFrames(for state: PetState) -> [NSImage] {
+    /// Swaps the entire sprite set in place (e.g. "Change Pet"), resetting
+    /// to .idle and restarting the frame timer.
+    func switchKind(to newKind: PetKind) {
+        guard newKind != kind else { return }
+        kind = newKind
+        loadFramesForCurrentKind()
+        currentState = .idle
+        frameIndex = 0
+        showCurrentFrame()
+        startTimerIfNeeded()
+    }
+
+    private func loadFramesForCurrentKind() {
+        framesByState[.idle] = Self.loadFrames(kind: kind, state: .idle)
+        framesByState[.irritated] = Self.loadFrames(kind: kind, state: .irritated)
+    }
+
+    private static func loadFrames(kind: PetKind, state: PetState) -> [NSImage] {
         var frames: [NSImage] = []
         var index = 0
-        while let image = NSImage(named: "\(state.rawValue)_\(index)") {
+        while let image = NSImage(named: "\(kind.assetPrefix)_\(state.rawValue)_\(index)") {
             frames.append(image)
             index += 1
         }

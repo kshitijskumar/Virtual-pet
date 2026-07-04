@@ -31,17 +31,53 @@ extension ColorResource {
 @available(iOS 11.0, macOS 10.7, tvOS 11.0, *)
 extension ImageResource {
 
-    /// The "idle_0" asset catalog image resource.
-    static let idle0 = ImageResource(name: "idle_0", bundle: resourceBundle)
+    /// The "bunny_idle_0" asset catalog image resource.
+    static let bunnyIdle0 = ImageResource(name: "bunny_idle_0", bundle: resourceBundle)
 
-    /// The "idle_1" asset catalog image resource.
-    static let idle1 = ImageResource(name: "idle_1", bundle: resourceBundle)
+    /// The "bunny_idle_1" asset catalog image resource.
+    static let bunnyIdle1 = ImageResource(name: "bunny_idle_1", bundle: resourceBundle)
 
-    /// The "irritated_0" asset catalog image resource.
-    static let irritated0 = ImageResource(name: "irritated_0", bundle: resourceBundle)
+    /// The "bunny_irritated_0" asset catalog image resource.
+    static let bunnyIrritated0 = ImageResource(name: "bunny_irritated_0", bundle: resourceBundle)
 
-    /// The "irritated_1" asset catalog image resource.
-    static let irritated1 = ImageResource(name: "irritated_1", bundle: resourceBundle)
+    /// The "bunny_irritated_1" asset catalog image resource.
+    static let bunnyIrritated1 = ImageResource(name: "bunny_irritated_1", bundle: resourceBundle)
+
+    /// The "cat_idle_0" asset catalog image resource.
+    static let catIdle0 = ImageResource(name: "cat_idle_0", bundle: resourceBundle)
+
+    /// The "cat_idle_1" asset catalog image resource.
+    static let catIdle1 = ImageResource(name: "cat_idle_1", bundle: resourceBundle)
+
+    /// The "cat_irritated_0" asset catalog image resource.
+    static let catIrritated0 = ImageResource(name: "cat_irritated_0", bundle: resourceBundle)
+
+    /// The "cat_irritated_1" asset catalog image resource.
+    static let catIrritated1 = ImageResource(name: "cat_irritated_1", bundle: resourceBundle)
+
+    /// The "chick_idle_0" asset catalog image resource.
+    static let chickIdle0 = ImageResource(name: "chick_idle_0", bundle: resourceBundle)
+
+    /// The "chick_idle_1" asset catalog image resource.
+    static let chickIdle1 = ImageResource(name: "chick_idle_1", bundle: resourceBundle)
+
+    /// The "chick_irritated_0" asset catalog image resource.
+    static let chickIrritated0 = ImageResource(name: "chick_irritated_0", bundle: resourceBundle)
+
+    /// The "chick_irritated_1" asset catalog image resource.
+    static let chickIrritated1 = ImageResource(name: "chick_irritated_1", bundle: resourceBundle)
+
+    /// The "dog_idle_0" asset catalog image resource.
+    static let dogIdle0 = ImageResource(name: "dog_idle_0", bundle: resourceBundle)
+
+    /// The "dog_idle_1" asset catalog image resource.
+    static let dogIdle1 = ImageResource(name: "dog_idle_1", bundle: resourceBundle)
+
+    /// The "dog_irritated_0" asset catalog image resource.
+    static let dogIrritated0 = ImageResource(name: "dog_irritated_0", bundle: resourceBundle)
+
+    /// The "dog_irritated_1" asset catalog image resource.
+    static let dogIrritated1 = ImageResource(name: "dog_irritated_1", bundle: resourceBundle)
 
 }
 

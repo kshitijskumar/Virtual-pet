@@ -7,18 +7,22 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		1EC1EFC1B349343CF994AC3F /* PetKind.swift in Sources */ = {isa = PBXBuildFile; fileRef = F04D685E0964643B0B0C3C34 /* PetKind.swift */; };
 		1ED46B5AC937EC5DCC24A02D /* PetPositionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE0E32ABC6E9FA91DF74E0B7 /* PetPositionStore.swift */; };
 		27914DA22ADEFF4BC7F38D9B /* PetState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50D86936A4DA008F5637037A /* PetState.swift */; };
 		4514C613FF4F00B5D7578E1E /* PetPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD9658588C42CCC57F167187 /* PetPanel.swift */; };
+		6594B0874DA251A177A77DA1 /* PetSelectionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBC3FBC9A75C792FEB2CC318 /* PetSelectionStore.swift */; };
 		71DE91D6335C3DFCB79129EE /* PetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF93C606DB6D6875891A42A1 /* PetView.swift */; };
 		85FA9AA1AF301ABC7B6CB0D3 /* SpriteAnimator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A23B06CAF2DDEC66B6DD4A42 /* SpriteAnimator.swift */; };
 		A91827C897FF680FD5F40675 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09ED6EEE8592A8C61A7D4921 /* AppDelegate.swift */; };
+		ACA387E0D452ACF087E229E4 /* PetPickerWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20F7DF6ABF1FF79363F94F1D /* PetPickerWindow.swift */; };
 		BD903619976E493121441EB9 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7639124C39049E404628A1D1 /* main.swift */; };
 		EC8EFF4A3968C5AD1457F869 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ADA02C1C2B698E36D39B6EDF /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		09ED6EEE8592A8C61A7D4921 /* AppDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		20F7DF6ABF1FF79363F94F1D /* PetPickerWindow.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PetPickerWindow.swift; sourceTree = "<group>"; };
 		3D260B7355959D56E2E6B7F1 /* DesktopCat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DesktopCat.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		50D86936A4DA008F5637037A /* PetState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PetState.swift; sourceTree = "<group>"; };
 		5EFE56ED01228758BD188DFE /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -27,8 +31,10 @@
 		ADA02C1C2B698E36D39B6EDF /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		BD9658588C42CCC57F167187 /* PetPanel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PetPanel.swift; sourceTree = "<group>"; };
 		BF8D17D29C20F24B4C1BF362 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.0.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
+		CBC3FBC9A75C792FEB2CC318 /* PetSelectionStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PetSelectionStore.swift; sourceTree = "<group>"; };
 		CE0E32ABC6E9FA91DF74E0B7 /* PetPositionStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PetPositionStore.swift; sourceTree = "<group>"; };
 		CF93C606DB6D6875891A42A1 /* PetView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PetView.swift; sourceTree = "<group>"; };
+		F04D685E0964643B0B0C3C34 /* PetKind.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PetKind.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -57,6 +63,7 @@
 			children = (
 				BD9658588C42CCC57F167187 /* PetPanel.swift */,
 				CF93C606DB6D6875891A42A1 /* PetView.swift */,
+				20F7DF6ABF1FF79363F94F1D /* PetPickerWindow.swift */,
 			);
 			name = Window;
 			path = Window;
@@ -74,6 +81,7 @@
 			isa = PBXGroup;
 			children = (
 				CE0E32ABC6E9FA91DF74E0B7 /* PetPositionStore.swift */,
+				CBC3FBC9A75C792FEB2CC318 /* PetSelectionStore.swift */,
 			);
 			name = Persistence;
 			path = Persistence;
@@ -84,6 +92,7 @@
 			children = (
 				50D86936A4DA008F5637037A /* PetState.swift */,
 				A23B06CAF2DDEC66B6DD4A42 /* SpriteAnimator.swift */,
+				F04D685E0964643B0B0C3C34 /* PetKind.swift */,
 			);
 			name = State;
 			path = State;
@@ -209,6 +218,9 @@
 				27914DA22ADEFF4BC7F38D9B /* PetState.swift in Sources */,
 				85FA9AA1AF301ABC7B6CB0D3 /* SpriteAnimator.swift in Sources */,
 				1ED46B5AC937EC5DCC24A02D /* PetPositionStore.swift in Sources */,
+				1EC1EFC1B349343CF994AC3F /* PetKind.swift in Sources */,
+				ACA387E0D452ACF087E229E4 /* PetPickerWindow.swift in Sources */,
+				6594B0874DA251A177A77DA1 /* PetSelectionStore.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

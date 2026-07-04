@@ -5,4 +5,7 @@
 /Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/State/PetState.swift
 /Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/State/SpriteAnimator.swift
 /Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Persistence/PetPositionStore.swift
+/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/State/PetKind.swift
+/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Window/PetPickerWindow.swift
+/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Persistence/PetSelectionStore.swift
 /Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/DerivedSources/GeneratedAssetSymbols.swift

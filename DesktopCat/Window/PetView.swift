@@ -9,10 +9,10 @@ final class PetView: NSView {
     private var dragStartScreenLocation: CGPoint = .zero
     private var dragStartWindowOrigin: CGPoint = .zero
 
-    override init(frame frameRect: NSRect) {
+    init(frame frameRect: NSRect, kind: PetKind) {
         imageView = NSImageView(frame: NSRect(origin: .zero, size: frameRect.size))
         imageView.imageScaling = .scaleProportionallyUpOrDown
-        animator = SpriteAnimator(imageView: imageView)
+        animator = SpriteAnimator(imageView: imageView, kind: kind)
         super.init(frame: frameRect)
         addSubview(imageView)
     }

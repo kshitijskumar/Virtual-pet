@@ -322,12 +322,19 @@ SWIFT_CLASS("_TtC10DesktopCat8PetPanel")
 - (nonnull instancetype)initWithContentRect:(NSRect)contentRect styleMask:(NSWindowStyleMask)style backing:(NSBackingStoreType)backingStoreType defer:(BOOL)flag SWIFT_UNAVAILABLE;
 @end
 
+/// Lets the user choose a <code>PetKind</code>. Shown mandatorily (no close button) on
+/// first launch, or reopened later as a cancelable window via “Change Pet…”.
+SWIFT_CLASS("_TtC10DesktopCat15PetPickerWindow")
+@interface PetPickerWindow : NSWindow <NSWindowDelegate>
+- (BOOL)windowShouldClose:(NSWindow * _Nonnull)sender SWIFT_WARN_UNUSED_RESULT;
+- (nonnull instancetype)initWithContentRect:(NSRect)contentRect styleMask:(NSWindowStyleMask)style backing:(NSBackingStoreType)backingStoreType defer:(BOOL)flag SWIFT_UNAVAILABLE;
+@end
+
 @class NSCoder;
 @class NSEvent;
 /// Hosts the sprite image view and handles the drag-to-irritate interaction.
 SWIFT_CLASS("_TtC10DesktopCat7PetView")
 @interface PetView : NSView
-- (nonnull instancetype)initWithFrame:(NSRect)frameRect OBJC_DESIGNATED_INITIALIZER;
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
 /// Ensure this view (not the image subview) receives all mouse events,
 /// so drag handling can’t be bypassed by hit-testing into a subview.
@@ -335,6 +342,7 @@ SWIFT_CLASS("_TtC10DesktopCat7PetView")
 - (void)mouseDown:(NSEvent * _Nonnull)event;
 - (void)mouseDragged:(NSEvent * _Nonnull)event;
 - (void)mouseUp:(NSEvent * _Nonnull)event;
+- (nonnull instancetype)initWithFrame:(NSRect)frameRect SWIFT_UNAVAILABLE;
 @end
 
 #endif

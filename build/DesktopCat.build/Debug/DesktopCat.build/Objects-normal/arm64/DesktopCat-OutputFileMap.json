@@ -36,6 +36,26 @@
     "swift-dependencies" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetPositionStore.swiftdeps",
     "swiftmodule" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetPositionStore~partial.swiftmodule"
   },
+  "/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Persistence/PetSelectionStore.swift" : {
+    "const-values" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetSelectionStore.swiftconstvalues",
+    "dependencies" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetSelectionStore.d",
+    "diagnostics" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetSelectionStore.dia",
+    "index-unit-output-path" : "/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetSelectionStore.o",
+    "llvm-bc" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetSelectionStore.bc",
+    "object" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetSelectionStore.o",
+    "swift-dependencies" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetSelectionStore.swiftdeps",
+    "swiftmodule" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetSelectionStore~partial.swiftmodule"
+  },
+  "/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/State/PetKind.swift" : {
+    "const-values" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetKind.swiftconstvalues",
+    "dependencies" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetKind.d",
+    "diagnostics" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetKind.dia",
+    "index-unit-output-path" : "/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetKind.o",
+    "llvm-bc" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetKind.bc",
+    "object" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetKind.o",
+    "swift-dependencies" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetKind.swiftdeps",
+    "swiftmodule" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetKind~partial.swiftmodule"
+  },
   "/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/State/PetState.swift" : {
     "const-values" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetState.swiftconstvalues",
     "dependencies" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetState.d",
@@ -65,6 +85,16 @@
     "object" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetPanel.o",
     "swift-dependencies" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetPanel.swiftdeps",
     "swiftmodule" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetPanel~partial.swiftmodule"
+  },
+  "/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Window/PetPickerWindow.swift" : {
+    "const-values" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetPickerWindow.swiftconstvalues",
+    "dependencies" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetPickerWindow.d",
+    "diagnostics" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetPickerWindow.dia",
+    "index-unit-output-path" : "/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetPickerWindow.o",
+    "llvm-bc" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetPickerWindow.bc",
+    "object" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetPickerWindow.o",
+    "swift-dependencies" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetPickerWindow.swiftdeps",
+    "swiftmodule" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetPickerWindow~partial.swiftmodule"
   },
   "/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Window/PetView.swift" : {
     "const-values" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/arm64/PetView.swiftconstvalues",

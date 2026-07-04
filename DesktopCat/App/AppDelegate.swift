@@ -5,24 +5,55 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private var panel: PetPanel!
     private var petView: PetView!
     private var statusItem: NSStatusItem!
+    private var pickerWindow: PetPickerWindow?
 
     private let contentSize = CGSize(width: 128, height: 128)
 
     func applicationDidFinishLaunching(_ notification: Notification) {
-        let origin = PetPositionStore.restoreOrigin(windowSize: contentSize)
-
-        panel = PetPanel(contentSize: contentSize, origin: origin)
-        petView = PetView(frame: CGRect(origin: .zero, size: contentSize))
-        panel.contentView = petView
-        panel.orderFrontRegardless()
-
         setUpStatusItem()
+
+        if let kind = PetSelectionStore.selectedKind {
+            presentPet(kind: kind)
+        } else {
+            presentPicker(mode: .mandatory) { [weak self] kind in
+                PetSelectionStore.selectedKind = kind
+                self?.presentPet(kind: kind)
+                self?.dismissPicker()
+            }
+        }
+
         observeScreenChanges()
         observeWake()
     }
 
     func applicationWillTerminate(_ notification: Notification) {
+        guard let panel = panel else { return }
         PetPositionStore.save(origin: panel.frame.origin, screen: panel.screen)
+    }
+
+    private func presentPet(kind: PetKind) {
+        let origin = PetPositionStore.restoreOrigin(windowSize: contentSize)
+        panel = PetPanel(contentSize: contentSize, origin: origin)
+        petView = PetView(frame: CGRect(origin: .zero, size: contentSize), kind: kind)
+        panel.contentView = petView
+        panel.orderFrontRegardless()
+    }
+
+    private func presentPicker(mode: PetPickerWindow.Mode, onSelect: @escaping (PetKind) -> Void) {
+        if let existing = pickerWindow {
+            existing.makeKeyAndOrderFront(nil)
+            return
+        }
+        let window = PetPickerWindow(mode: mode)
+        window.onSelect = onSelect
+        pickerWindow = window
+        NSApp.activate(ignoringOtherApps: true)
+        window.makeKeyAndOrderFront(nil)
+    }
+
+    private func dismissPicker() {
+        pickerWindow?.close()
+        pickerWindow = nil
     }
 
     private func setUpStatusItem() {
@@ -31,11 +62,24 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
         let menu = NSMenu()
         menu.addItem(NSMenuItem(
+            title: "Change Pet...",
+            action: #selector(changePetTapped),
+            keyEquivalent: ""
+        ))
+        menu.addItem(NSMenuItem(
             title: "Quit Desktop Cat",
             action: #selector(NSApplication.terminate(_:)),
             keyEquivalent: "q"
         ))
         statusItem.menu = menu
+    }
+
+    @objc private func changePetTapped() {
+        presentPicker(mode: .changeable) { [weak self] kind in
+            PetSelectionStore.selectedKind = kind
+            self?.petView.animator.switchKind(to: kind)
+            self?.dismissPicker()
+        }
     }
 
     /// Reposition onto a remaining display if the pet's current screen
@@ -50,6 +94,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     }
 
     @objc private func screenParametersDidChange() {
+        guard let panel = panel else { return }
         guard let currentScreen = panel.screen, NSScreen.screens.contains(currentScreen) else {
             let origin = PetPositionStore.defaultOrigin(windowSize: contentSize)
             panel.setFrameOrigin(origin)
@@ -70,6 +115,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     }
 
     @objc private func screensDidWake() {
+        guard let panel = panel else { return }
         panel.orderFrontRegardless()
         panel.collectionBehavior = [.canJoinAllSpaces, .fullScreenAuxiliary]
         panel.level = .floating
