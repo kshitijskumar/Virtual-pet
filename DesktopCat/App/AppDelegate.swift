@@ -6,6 +6,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private var petView: PetView!
     private var statusItem: NSStatusItem!
     private var pickerWindow: PetPickerWindow?
+    private var batteryMonitor: BatteryMonitor!
+    private var isLowBattery = false
 
     private let contentSize = CGSize(width: 128, height: 128)
 
@@ -24,6 +26,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
         observeScreenChanges()
         observeWake()
+        batteryMonitor = BatteryMonitor { [weak self] isLow in
+            self?.isLowBattery = isLow
+            self?.petView?.setLowBatteryMode(isLow)
+        }
     }
 
     func applicationWillTerminate(_ notification: Notification) {
@@ -37,6 +43,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         petView = PetView(frame: CGRect(origin: .zero, size: contentSize), kind: kind)
         panel.contentView = petView
         panel.orderFrontRegardless()
+        petView.setLowBatteryMode(isLowBattery)
     }
 
     private func presentPicker(mode: PetPickerWindow.Mode, onSelect: @escaping (PetKind) -> Void) {
@@ -76,9 +83,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     @objc private func changePetTapped() {
         presentPicker(mode: .changeable) { [weak self] kind in
+            guard let self = self else { return }
             PetSelectionStore.selectedKind = kind
-            self?.petView.animator.switchKind(to: kind)
-            self?.dismissPicker()
+            self.petView.animator.switchKind(to: kind)
+            self.petView.setLowBatteryMode(self.isLowBattery)
+            self.dismissPicker()
         }
     }
 

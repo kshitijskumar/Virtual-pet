@@ -30,26 +30,6 @@
 			<key>catalogPath</key>
 			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
 			<key>objcSymbol</key>
-			<string>ACImageNameBunnyIrritated0</string>
-			<key>relativePath</key>
-			<string>./bunny_irritated_0.imageset</string>
-			<key>swiftSymbol</key>
-			<string>bunnyIrritated0</string>
-		</dict>
-		<dict>
-			<key>catalogPath</key>
-			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
-			<key>objcSymbol</key>
-			<string>ACImageNameBunnyIrritated1</string>
-			<key>relativePath</key>
-			<string>./bunny_irritated_1.imageset</string>
-			<key>swiftSymbol</key>
-			<string>bunnyIrritated1</string>
-		</dict>
-		<dict>
-			<key>catalogPath</key>
-			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
-			<key>objcSymbol</key>
 			<string>ACImageNameCatIdle0</string>
 			<key>relativePath</key>
 			<string>./cat_idle_0.imageset</string>
@@ -70,21 +50,161 @@
 			<key>catalogPath</key>
 			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
 			<key>objcSymbol</key>
-			<string>ACImageNameCatIrritated0</string>
+			<string>ACImageNameCatSleep0</string>
 			<key>relativePath</key>
-			<string>./cat_irritated_0.imageset</string>
+			<string>./cat_sleep_0.imageset</string>
 			<key>swiftSymbol</key>
-			<string>catIrritated0</string>
+			<string>catSleep0</string>
 		</dict>
 		<dict>
 			<key>catalogPath</key>
 			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
 			<key>objcSymbol</key>
-			<string>ACImageNameCatIrritated1</string>
+			<string>ACImageNameCatSleep1</string>
 			<key>relativePath</key>
-			<string>./cat_irritated_1.imageset</string>
+			<string>./cat_sleep_1.imageset</string>
 			<key>swiftSymbol</key>
-			<string>catIrritated1</string>
+			<string>catSleep1</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACImageNameCatWalkLeft0</string>
+			<key>relativePath</key>
+			<string>./cat_walk_left_0.imageset</string>
+			<key>swiftSymbol</key>
+			<string>catWalkLeft0</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACImageNameCatWalkLeft1</string>
+			<key>relativePath</key>
+			<string>./cat_walk_left_1.imageset</string>
+			<key>swiftSymbol</key>
+			<string>catWalkLeft1</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACImageNameCatWalkLeft2</string>
+			<key>relativePath</key>
+			<string>./cat_walk_left_2.imageset</string>
+			<key>swiftSymbol</key>
+			<string>catWalkLeft2</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACImageNameCatWalkLeft3</string>
+			<key>relativePath</key>
+			<string>./cat_walk_left_3.imageset</string>
+			<key>swiftSymbol</key>
+			<string>catWalkLeft3</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACImageNameCatWalkLeft4</string>
+			<key>relativePath</key>
+			<string>./cat_walk_left_4.imageset</string>
+			<key>swiftSymbol</key>
+			<string>catWalkLeft4</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACImageNameCatWalkLeft5</string>
+			<key>relativePath</key>
+			<string>./cat_walk_left_5.imageset</string>
+			<key>swiftSymbol</key>
+			<string>catWalkLeft5</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACImageNameCatWalkLeft6</string>
+			<key>relativePath</key>
+			<string>./cat_walk_left_6.imageset</string>
+			<key>swiftSymbol</key>
+			<string>catWalkLeft6</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACImageNameCatWalkRight0</string>
+			<key>relativePath</key>
+			<string>./cat_walk_right_0.imageset</string>
+			<key>swiftSymbol</key>
+			<string>catWalkRight0</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACImageNameCatWalkRight1</string>
+			<key>relativePath</key>
+			<string>./cat_walk_right_1.imageset</string>
+			<key>swiftSymbol</key>
+			<string>catWalkRight1</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACImageNameCatWalkRight2</string>
+			<key>relativePath</key>
+			<string>./cat_walk_right_2.imageset</string>
+			<key>swiftSymbol</key>
+			<string>catWalkRight2</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACImageNameCatWalkRight3</string>
+			<key>relativePath</key>
+			<string>./cat_walk_right_3.imageset</string>
+			<key>swiftSymbol</key>
+			<string>catWalkRight3</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACImageNameCatWalkRight4</string>
+			<key>relativePath</key>
+			<string>./cat_walk_right_4.imageset</string>
+			<key>swiftSymbol</key>
+			<string>catWalkRight4</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACImageNameCatWalkRight5</string>
+			<key>relativePath</key>
+			<string>./cat_walk_right_5.imageset</string>
+			<key>swiftSymbol</key>
+			<string>catWalkRight5</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACImageNameCatWalkRight6</string>
+			<key>relativePath</key>
+			<string>./cat_walk_right_6.imageset</string>
+			<key>swiftSymbol</key>
+			<string>catWalkRight6</string>
 		</dict>
 		<dict>
 			<key>catalogPath</key>
@@ -110,26 +230,6 @@
 			<key>catalogPath</key>
 			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
 			<key>objcSymbol</key>
-			<string>ACImageNameChickIrritated0</string>
-			<key>relativePath</key>
-			<string>./chick_irritated_0.imageset</string>
-			<key>swiftSymbol</key>
-			<string>chickIrritated0</string>
-		</dict>
-		<dict>
-			<key>catalogPath</key>
-			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
-			<key>objcSymbol</key>
-			<string>ACImageNameChickIrritated1</string>
-			<key>relativePath</key>
-			<string>./chick_irritated_1.imageset</string>
-			<key>swiftSymbol</key>
-			<string>chickIrritated1</string>
-		</dict>
-		<dict>
-			<key>catalogPath</key>
-			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
-			<key>objcSymbol</key>
 			<string>ACImageNameDogIdle0</string>
 			<key>relativePath</key>
 			<string>./dog_idle_0.imageset</string>
@@ -145,26 +245,6 @@
 			<string>./dog_idle_1.imageset</string>
 			<key>swiftSymbol</key>
 			<string>dogIdle1</string>
-		</dict>
-		<dict>
-			<key>catalogPath</key>
-			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
-			<key>objcSymbol</key>
-			<string>ACImageNameDogIrritated0</string>
-			<key>relativePath</key>
-			<string>./dog_irritated_0.imageset</string>
-			<key>swiftSymbol</key>
-			<string>dogIrritated0</string>
-		</dict>
-		<dict>
-			<key>catalogPath</key>
-			<string>/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Resources/Assets.xcassets</string>
-			<key>objcSymbol</key>
-			<string>ACImageNameDogIrritated1</string>
-			<key>relativePath</key>
-			<string>./dog_irritated_1.imageset</string>
-			<key>swiftSymbol</key>
-			<string>dogIrritated1</string>
 		</dict>
 	</array>
 	<key>symbols</key>

@@ -332,7 +332,9 @@ SWIFT_CLASS("_TtC10DesktopCat15PetPickerWindow")
 
 @class NSCoder;
 @class NSEvent;
-/// Hosts the sprite image view and handles the drag-to-irritate interaction.
+/// Hosts the sprite image view and handles the drag interaction, switching
+/// to a walk animation facing the drag direction while moving. Also displays
+/// a sleep animation when told the battery is low and unplugged.
 SWIFT_CLASS("_TtC10DesktopCat7PetView")
 @interface PetView : NSView
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;

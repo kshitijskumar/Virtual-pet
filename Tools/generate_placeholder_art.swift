@@ -19,8 +19,6 @@ func idleColor(for kind: Kind) -> NSColor {
     }
 }
 
-let irritatedColor = NSColor(calibratedRed: 0.85, green: 0.35, blue: 0.30, alpha: 1.0)
-
 func drawEars(kind: Kind, bodyRect: CGRect, bob: CGFloat, color: NSColor, outline: NSColor) {
     switch kind {
     case .cat:
@@ -85,14 +83,14 @@ func drawExtras(kind: Kind, bob: CGFloat) {
     }
 }
 
-func drawPet(kind: Kind, irritated: Bool, bob: CGFloat) -> NSImage {
+func drawPet(kind: Kind, bob: CGFloat) -> NSImage {
     let image = NSImage(size: size)
     image.lockFocus()
     defer { image.unlockFocus() }
     guard let ctx = NSGraphicsContext.current?.cgContext else { return image }
     ctx.clear(CGRect(origin: .zero, size: size))
 
-    let bodyColor = irritated ? irritatedColor : idleColor(for: kind)
+    let bodyColor = idleColor(for: kind)
     let outline = NSColor.black.withAlphaComponent(0.7)
     let bodyRect = CGRect(x: 20, y: 20 - bob, width: 88, height: 88)
 
@@ -109,39 +107,17 @@ func drawPet(kind: Kind, irritated: Bool, bob: CGFloat) -> NSImage {
 
     // Eyes
     let eyeY: CGFloat = 68 - bob
-    if irritated {
-        NSColor.black.setStroke()
-        let lEye = NSBezierPath()
-        lEye.lineWidth = 4
-        lEye.move(to: CGPoint(x: 44, y: eyeY - 4))
-        lEye.line(to: CGPoint(x: 56, y: eyeY + 4))
-        lEye.stroke()
-        let rEye = NSBezierPath()
-        rEye.lineWidth = 4
-        rEye.move(to: CGPoint(x: 84, y: eyeY - 4))
-        rEye.line(to: CGPoint(x: 72, y: eyeY + 4))
-        rEye.stroke()
-    } else {
-        NSColor.black.setFill()
-        NSBezierPath(ovalIn: CGRect(x: 46, y: eyeY - 4, width: 10, height: 10)).fill()
-        NSBezierPath(ovalIn: CGRect(x: 72, y: eyeY - 4, width: 10, height: 10)).fill()
-    }
+    NSColor.black.setFill()
+    NSBezierPath(ovalIn: CGRect(x: 46, y: eyeY - 4, width: 10, height: 10)).fill()
+    NSBezierPath(ovalIn: CGRect(x: 72, y: eyeY - 4, width: 10, height: 10)).fill()
 
     // Mouth
     let mouthY: CGFloat = 48 - bob
     let mouth = NSBezierPath()
     mouth.lineWidth = 3
     NSColor.black.setStroke()
-    if irritated {
-        mouth.move(to: CGPoint(x: 50, y: mouthY))
-        mouth.line(to: CGPoint(x: 56, y: mouthY + 6))
-        mouth.line(to: CGPoint(x: 62, y: mouthY))
-        mouth.line(to: CGPoint(x: 68, y: mouthY + 6))
-        mouth.line(to: CGPoint(x: 74, y: mouthY))
-    } else {
-        mouth.move(to: CGPoint(x: 52, y: mouthY + 4))
-        mouth.curve(to: CGPoint(x: 76, y: mouthY + 4), controlPoint1: CGPoint(x: 60, y: mouthY - 4), controlPoint2: CGPoint(x: 68, y: mouthY - 4))
-    }
+    mouth.move(to: CGPoint(x: 52, y: mouthY + 4))
+    mouth.curve(to: CGPoint(x: 76, y: mouthY + 4), controlPoint1: CGPoint(x: 60, y: mouthY - 4), controlPoint2: CGPoint(x: 68, y: mouthY - 4))
     mouth.stroke()
 
     // Whiskers (skip for chick, keep for others for visual consistency)
@@ -220,13 +196,9 @@ let assetsDir = CommandLine.arguments[1]
 let kindsToGenerate: [Kind] = [.dog, .bunny, .chick]
 
 for kind in kindsToGenerate {
-    let idle0 = drawPet(kind: kind, irritated: false, bob: 0)
-    let idle1 = drawPet(kind: kind, irritated: false, bob: 4)
-    let irritated0 = drawPet(kind: kind, irritated: true, bob: 0)
-    let irritated1 = drawPet(kind: kind, irritated: true, bob: -3)
+    let idle0 = drawPet(kind: kind, bob: 0)
+    let idle1 = drawPet(kind: kind, bob: 4)
 
     writeImageset(assetsDir: assetsDir, name: "\(kind.rawValue)_idle_0", image: idle0)
     writeImageset(assetsDir: assetsDir, name: "\(kind.rawValue)_idle_1", image: idle1)
-    writeImageset(assetsDir: assetsDir, name: "\(kind.rawValue)_irritated_0", image: irritated0)
-    writeImageset(assetsDir: assetsDir, name: "\(kind.rawValue)_irritated_1", image: irritated1)
 }

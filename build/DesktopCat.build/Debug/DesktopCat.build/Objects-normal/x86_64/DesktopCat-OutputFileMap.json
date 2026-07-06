@@ -46,6 +46,16 @@
     "swift-dependencies" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/x86_64/PetSelectionStore.swiftdeps",
     "swiftmodule" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/x86_64/PetSelectionStore~partial.swiftmodule"
   },
+  "/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/Power/BatteryMonitor.swift" : {
+    "const-values" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/x86_64/BatteryMonitor.swiftconstvalues",
+    "dependencies" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/x86_64/BatteryMonitor.d",
+    "diagnostics" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/x86_64/BatteryMonitor.dia",
+    "index-unit-output-path" : "/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/x86_64/BatteryMonitor.o",
+    "llvm-bc" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/x86_64/BatteryMonitor.bc",
+    "object" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/x86_64/BatteryMonitor.o",
+    "swift-dependencies" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/x86_64/BatteryMonitor.swiftdeps",
+    "swiftmodule" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/x86_64/BatteryMonitor~partial.swiftmodule"
+  },
   "/Users/kshitijkumar/StudioProjects/virtual-pet/DesktopCat/State/PetKind.swift" : {
     "const-values" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/x86_64/PetKind.swiftconstvalues",
     "dependencies" : "/Users/kshitijkumar/StudioProjects/virtual-pet/build/DesktopCat.build/Debug/DesktopCat.build/Objects-normal/x86_64/PetKind.d",

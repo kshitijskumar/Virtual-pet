@@ -1,10 +1,10 @@
 # Desktop Cat
 
-A lightweight always-on-top desktop pet for macOS. The cat floats above all
-other windows, survives Space switches and full-screen apps, and reacts when
-you drag it.
+A lightweight always-on-top desktop pet for macOS. The pet floats above all
+other windows, survives Space switches and full-screen apps, and walks in the
+direction you drag it.
 
-v1 scope: persistent overlay + drag-to-irritate. See the PRD for full details.
+v1 scope: persistent overlay + drag-to-walk. See the PRD for full details.
 
 ## Building & running
 
@@ -37,10 +37,19 @@ You only need to do this once — after that, it opens normally.
 
 ## Placeholder art
 
-The idle/irritated sprites are simple programmer art, not final artwork.
-Real sprite sheets can replace them by adding same-named images
-(`idle_0`, `idle_1`, `irritated_0`, `irritated_1`, ...) to
+The idle/walk/sleep sprites are placeholder art, not final artwork. Real
+sprite sheets can replace them by adding same-named images (`cat_idle_0`,
+`cat_idle_1`, `cat_walk_left_0`, `cat_walk_right_0`, `cat_sleep_0`, ...) to
 `DesktopCat/Resources/Assets.xcassets` — no code changes needed.
+
+## Battery-aware sleep
+
+When the battery is below 10% and not plugged in, the pet switches to a
+sleep animation until charged or the battery recovers. This is driven by
+`BatteryMonitor` (`DesktopCat/Power/BatteryMonitor.swift`), which uses
+IOKit's `IOPSNotificationCreateRunLoopSource` to react to power source
+change notifications — there's no polling timer, so it costs nothing when
+the power state isn't changing.
 
 ## Manual QA checklist
 
@@ -58,7 +67,15 @@ Real sprite sheets can replace them by adding same-named images
 - [ ] Sleep/wake the display: cat still present and responsive afterward
 
 **Drag reaction**
-- [ ] Mouse down instantly shows the irritated sprite
 - [ ] Dragging follows the cursor 1:1 with no lag
-- [ ] Mouse up instantly reverts to idle
-- [ ] A plain click (no movement) still cycles irritated -> idle correctly
+- [ ] Dragging right shows the walk-right animation; dragging left shows walk-left
+- [ ] Reversing direction mid-drag switches the animation immediately
+- [ ] Mouse up instantly reverts to idle (or sleep, if the battery is currently low)
+- [ ] A plain click (no movement) has no effect (no state change)
+
+**Battery-aware sleep**
+- [ ] Unplug the charger with battery below 10%: pet switches to sleep almost immediately (no noticeable delay/polling lag)
+- [ ] Plug in the charger while battery is below 10%: pet wakes back to idle immediately
+- [ ] Battery recovers above 10% while unplugged: pet wakes back to idle
+- [ ] Dragging a sleeping pet still shows the walk animation; releasing returns to sleep (not idle) if still low+unplugged
+- [ ] Changing pet via "Change Pet..." while low battery keeps the sleep animation for the newly selected pet (if it has sleep art)
